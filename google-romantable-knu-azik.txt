@@ -71,6 +71,7 @@ dc	でき
 dd	でん
 de	で
 df	で
+dgu	どぅ
 dh	づう
 di	ぢ
 dj'	ぢー
@@ -477,6 +478,7 @@ tb	たび
 tc	てき
 td	てん
 te	て
+tgu	とぅ
 th	つう
 ti	ち
 tj	つん
